@@ -1,0 +1,39 @@
+name: Actualizar lista
+
+on:
+  schedule:
+    - cron: "17 */3 * * *" # cada 3 horas
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-lista
+  cancel-in-progress: false
+
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: python -m pip install --upgrade pip && pip install pillow cairosvg numpy scipy
+
+      - name: Actualizar lista
+        run: python3 logos.py
+
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lista.m3u landscape opciones.md uso.json
+          git diff --cached --quiet || (git commit -m "Actualizar lista" && git pull --rebase -X theirs && git push)

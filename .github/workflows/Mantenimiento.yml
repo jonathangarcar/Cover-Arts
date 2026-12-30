@@ -1,0 +1,47 @@
+name: Mantenimiento unico
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-lista
+  cancel-in-progress: false
+
+jobs:
+  mantenimiento:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Aligerar imagenes y borrar las que no se usan
+        run: |
+          python3 - <<'PY'
+          import pathlib, re
+          from PIL import Image
+          texto = pathlib.Path("lista.m3u").read_text(encoding="utf-8")
+          en_uso = set(re.findall(r"landscape/([0-9a-f]+\.png)", texto))
+          if len(en_uso) < 100:
+              raise SystemExit("La lista parece incompleta; no se borra nada")
+          for png in pathlib.Path("landscape").glob("*.png"):
+              if png.name not in en_uso:
+                  png.unlink()
+                  continue
+              imagen = Image.open(png).convert("RGB")
+              if imagen.width > 512:
+                  imagen.resize((512, 512), Image.Resampling.LANCZOS).quantize(256).save(png, optimize=True)
+          PY
+      - name: Dejar el historial en un solo commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan limpio
+          git add -A
+          git commit -q -m "Repo limpio"
+          git push --force origin limpio:main
