@@ -37,9 +37,9 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## El Salvador · Canal 12
-1. ✅ SD · opc 1
-2. ✅ SD · opc 2
-3. ✅ SD · opc 3
+1. ✅ SD · opc 2
+2. ✅ SD · opc 3
+3. ❌ SD · opc 1
 
 ## El Salvador · Canal TRV
 1. ❌ sin calidad · opc 1
@@ -133,7 +133,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Guatemala · Barbe TV
-1. ❌ HD · opc 1
+1. ✅ HD · opc 1
 
 ## Guatemala · Aurora MF
 1. ✅ HD · opc 1
@@ -164,7 +164,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Guatemala · Imagen TV
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## Guatemala · Luna TV
 1. ✅ HD · opc 1
@@ -183,7 +183,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Guatemala · Canal 13
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## Guatemala · Multivisión Canal 3
 1. ✅ sin calidad · opc 1
@@ -233,17 +233,17 @@ El número es el orden en que aparece cada opción en la app.
 3. ❌ SD · opc 1
 
 ## Honduras · Canal 5 El Líder
-1. ✅ HD · opc 1
+1. ✅ SD · opc 2
 2. ✅ SD · opc 2
-3. ✅ SD · opc 2
+3. ❌ HD · opc 1
 
 ## Honduras · Canal 11
 1. ✅ HD · opc 1
-2. ✅ SD · opc 3
-3. ❌ HD · opc 2
+2. ✅ HD · opc 2
+3. ✅ SD · opc 3
 
 ## Honduras · TSi
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## Honduras · Deportes TVC
 1. ✅ HD · opc 3
@@ -266,7 +266,7 @@ El número es el orden en que aparece cada opción en la app.
 3. ✅ HD · opc 3
 
 ## Honduras · Q'Hubo TV
-1. ❌ HD · opc 1
+1. ✅ HD · opc 1
 
 ## Honduras · RCV TV
 1. ✅ HD · opc 1
@@ -290,7 +290,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Honduras · TV Centro 27.2
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## Honduras · Sula TV
 1. ❌ HD · opc 1
@@ -389,7 +389,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Costa Rica · TDtv TD+
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## Costa Rica · Canal 14
 1. ✅ HD · opc 1
@@ -531,13 +531,13 @@ El número es el orden en que aparece cada opción en la app.
 1. ❌ HD · opc 1
 
 ## México · XHFGL ON TV Canal 15
-1. ❌ HD · opc 1
+1. ✅ HD · opc 1
 
 ## México · XHUNES Señal España
 1. ✅ HD · opc 1
 
 ## México · Tele Yucatan
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## México · Ultra TV Puebla
 1. ✅ HD · opc 1
@@ -576,7 +576,7 @@ El número es el orden en que aparece cada opción en la app.
 2. ✅ sin calidad · opc 2
 
 ## Colombia · UMC TV
-1. ❌ HD · opc 1
+1. ✅ HD · opc 1
 
 ## Colombia · Señal Colombia
 1. ✅ sin calidad · opc 1 · geo-blocked
@@ -585,7 +585,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1 · geo-blocked
 
 ## Colombia · Canal CHD
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 2. ❌ sin calidad · opc 1
 
 ## Colombia · Red+
@@ -827,8 +827,8 @@ El número es el orden en que aparece cada opción en la app.
 
 ## Perú · Willax TV
 1. ✅ HD · opc 1
-2. ✅ HD · opc 3
-3. ✅ SD · opc 2
+2. ✅ SD · opc 2
+3. ❌ HD · opc 3
 
 ## Perú · Panamericana Televisión
 1. ✅ HD · opc 1
@@ -902,7 +902,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Perú · Impacto TV Digital
-1. ✅ SD · opc 1
+1. ❌ SD · opc 1
 
 ## Perú · ECO Television
 1. ✅ sin calidad · opc 1
@@ -1332,13 +1332,13 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Paraguay · Telequince
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## Paraguay · CAD TV
 1. ✅ sin calidad · opc 1
 
 ## Paraguay · Oasis TV
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## Paraguay · MIPTV
 1. ✅ sin calidad · opc 1
@@ -1457,7 +1457,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## República Dominicana · Entuno TV
-1. ❌ HD · opc 1
+1. ✅ HD · opc 1
 
 ## República Dominicana · Femenina TV
 1. ✅ HD · opc 1
@@ -1631,7 +1631,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Venezuela · TVES
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Venezuela · Canal Grande Television
 1. ✅ sin calidad · opc 1
@@ -1695,7 +1695,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Bolivia · Bolivisión LPZ
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Bolivia · RTP
 1. ✅ sin calidad · opc 1
@@ -1723,7 +1723,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Bolivia · Unitel SCZ
-1. ✅ sin calidad · opc 1 · geo-blocked
+1. ❌ sin calidad · opc 1 · geo-blocked
 
 ## Bolivia · Unitel LPZ
 1. ❌ sin calidad · opc 1 · geo-blocked
@@ -1739,11 +1739,11 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Bolivia · Red Uno SCZ
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 2. ❌ HD · opc 1
 
 ## Bolivia · Red Uno LPZ
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 2. ❌ HD · opc 1
 
 ## Bolivia · Red Uno CBBA
@@ -1762,8 +1762,8 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Bolivia · Bolivia TV
-1. ✅ HD · opc 3
-2. ✅ SD · opc 1
+1. ✅ SD · opc 1
+2. ❌ HD · opc 3
 
 ## Bolivia · Bolivia TV 7.1
 1. ❌ sin calidad · opc 1
@@ -1788,7 +1788,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Bolivia · SPC Canal 15
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## España · La 1 de TVE
 1. ✅ sin calidad · opc 1
@@ -1919,7 +1919,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## España · Canal 7 TeleValencia
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## España · Onda Valencia TV
 1. ✅ sin calidad · opc 1
@@ -2046,7 +2046,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## España · Almería TV
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## España · Canal San Roque
 1. ✅ sin calidad · opc 1
@@ -2220,7 +2220,7 @@ El número es el orden en que aparece cada opción en la app.
 
 ## Anime · EnerGeek Retro
 1. ✅ sin calidad · opc 1
-2. ❌ sin calidad · opc 2
+2. ✅ sin calidad · opc 2
 
 ## Anime · TALTAL TV
 1. ✅ sin calidad · opc 1
@@ -2291,7 +2291,7 @@ El número es el orden en que aparece cada opción en la app.
 4. ✅ SD · opc 3
 
 ## Anime · EnerGeek Fan
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Anime · Animotion
 1. ✅ sin calidad · opc 1
@@ -2569,7 +2569,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Cine / Películas · Cine Western
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Cine / Películas · WEST TV
 1. ✅ sin calidad · opc 1
@@ -2627,7 +2627,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Cine / Películas · Atacama TV
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Cine / Películas · Metro TV
 1. ✅ sin calidad · opc 1
@@ -2642,7 +2642,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Cine / Películas · Action Movie Channel
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Cine / Películas · rumba TV cine
 1. ✅ sin calidad · opc 1
@@ -3055,7 +3055,7 @@ El número es el orden en que aparece cada opción en la app.
 
 ## Entretenimiento Premium · Canal 9
 1. ✅ sin calidad · opc 1
-2. ✅ sin calidad · opc 2
+2. ❌ sin calidad · opc 2
 
 ## Entretenimiento Premium · Nueve
 1. ✅ sin calidad · opc 1
@@ -3082,7 +3082,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · Crom TV
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · Xtra TV
 1. ✅ sin calidad · opc 1
@@ -3097,7 +3097,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · Ultra TV Digital
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · Sicarios y Acción
 1. ❌ sin calidad · opc 1
@@ -3115,7 +3115,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · EPA TV
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · Apanines TV
 1. ✅ sin calidad · opc 1
@@ -3336,7 +3336,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · CEACOM TV
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · XtremaTV
 1. ✅ sin calidad · opc 1
@@ -3388,7 +3388,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · UPEA TV
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · RN Televisión
 1. ✅ sin calidad · opc 1
@@ -3418,14 +3418,14 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · Canal Pulpo TV
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · Alternativa TV
 1. ✅ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · Planeta Radio TV
-1. ✅ sin calidad · opc 1
-2. ✅ sin calidad · opc 2
+1. ❌ sin calidad · opc 1
+2. ❌ sin calidad · opc 2
 
 ## Entretenimiento / Cine / Series · ContacTV
 1. ❌ sin calidad · opc 1
@@ -3643,7 +3643,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Informativos · Canal CVI Cubavision
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Informativos · WIPR
 1. ❌ sin calidad · opc 1
@@ -3813,9 +3813,9 @@ El número es el orden en que aparece cada opción en la app.
 1. ❌ sin calidad · opc 1
 
 ## Infantiles · Plim Plim TV
-1. ✅ sin calidad · opc 2
-2. ✅ sin calidad · opc 3
-3. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 3
+2. ❌ sin calidad · opc 1
+3. ❌ sin calidad · opc 2
 
 ## Infantiles · Canal infantil
 1. ✅ sin calidad · opc 1
@@ -3897,7 +3897,7 @@ El número es el orden en que aparece cada opción en la app.
 3. ✅ sin calidad · opc 3
 
 ## Infantiles · Canal LMS
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Infantiles · RetroMagico
 1. ✅ sin calidad · opc 1
@@ -4320,8 +4320,8 @@ El número es el orden en que aparece cada opción en la app.
 
 ## FOX · FOX NIC
 1. ✅ sin calidad · opc 1
-2. ✅ sin calidad · opc 2
-3. ✅ sin calidad · opc 3
+2. ✅ sin calidad · opc 3
+3. ❌ sin calidad · opc 2
 
 ## Deportes · Claro Sports
 1. ✅ HD · opc 1
@@ -4455,11 +4455,11 @@ El número es el orden en que aparece cada opción en la app.
 1. ❌ HD · opc 1
 
 ## Deportes · DAZN 1
-1. ❌ HD · opc 1
+1. ✅ HD · opc 1
 2. ❌ HD · opc 2
 
 ## Deportes · DAZN 2
-1. ❌ HD · opc 1
+1. ✅ HD · opc 1
 
 ## Deportes · DAZN 3
 1. ❌ HD · opc 1
@@ -4595,9 +4595,9 @@ El número es el orden en que aparece cada opción en la app.
 8. ✅ sin calidad · opc 10
 
 ## ESPN · ESPN
-1. ✅ HD · opc 2
-2. ✅ HD · opc 3
-3. ❌ HD · opc 1
+1. ✅ HD · opc 1
+2. ✅ HD · opc 2
+3. ✅ HD · opc 3
 
 ## ESPN · ESPN 2
 1. ✅ HD · opc 1
@@ -4717,7 +4717,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ❌ sin calidad · opc 1
 
 ## Religiosos · Canal 4 San Juan
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Religiosos · Canal 55 Telemorisco TV
 1. ✅ sin calidad · opc 1
@@ -4753,7 +4753,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Religiosos · Gracia TV
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Religiosos · Televida Chillán
 1. ✅ sin calidad · opc 1
@@ -4771,7 +4771,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Religiosos · Telefides
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Religiosos · San José TV
 1. ✅ sin calidad · opc 1
