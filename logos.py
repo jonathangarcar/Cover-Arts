@@ -34,7 +34,7 @@ TAM_LIENZO = 512
 MAX_LOGO = 440
 DIAS_SIN_USO = 7
 FONDO_OSCURO = (18, 18, 22, 255)
-HASH_VERSION = "|v9"
+HASH_VERSION = "|v10"
 
 LOGOS = {
     "dsports": LAM + "dsports-lam.png",
@@ -119,6 +119,7 @@ RE_NON_ALNUM = re.compile(r"[^a-z0-9]")
 
 _LOCK = threading.Lock()
 _FALLIDAS = set()
+_VERSIONES = {}  # url de tv-logos -> hash del archivo en git
 _STATS = {"cache": 0, "nuevos": 0, "fallback": 0, "omitidas_fallidas": 0}
 
 
@@ -158,19 +159,33 @@ def indice():
             check=True,
         )
         rutas = subprocess.run(
-            ["git", "-C", tmp, "ls-tree", "-r", "--name-only", "HEAD", "countries"],
+            ["git", "-C", tmp, "ls-tree", "-r", "HEAD", "countries"],
             check=True,
             capture_output=True,
             text=True,
         ).stdout.splitlines()
 
-    for r in rutas:
+    for fila in rutas:
+        meta, r = fila.split("\t", 1)
+        _VERSIONES[TV + r.removeprefix("countries/")] = meta.split()[2]
         partes = r.split("/")
         if len(partes) == 3 and partes[1] in CODIGOS and r.endswith(".png"):
             pais = partes[1]
             base = partes[2][:-4].removesuffix("-" + CODIGOS[pais])
             idx.setdefault(slug(base), {})[pais] = f"{TV}{pais}/{partes[2]}"
     return idx
+
+
+def logo_telemundo(nombre):
+    """Logo de tv-logos para Telemundo. Deportes se deja como esta."""
+    s = slug(nombre)
+    if not s.startswith("telemundo") or s.startswith("telemundodeportes"):
+        return None
+    if "internacional" in nombre.lower():
+        return AR + "telemundo-international-ar.png"
+    if "puertorico" in s:
+        return TV + "united-states/us-local/telemundo/telemundo-puerto-rico-wkaq-tv-us-pr.png"
+    return TV + "united-states/telemundo-us.png"
 
 
 def es_espn_numerado(s, c):
@@ -307,6 +322,16 @@ def preparar(url):
     return logo.crop(bbox)
 
 
+def nombre_cache(url):
+    """El nombre cambia si cambia la fuente usada o su contenido."""
+    firma = HASH_VERSION + url
+    if url.startswith(MINE):
+        ruta = pathlib.Path(urllib.parse.unquote(url[len(RAIZ):]))
+        firma += hashlib.sha1(ruta.read_bytes()).hexdigest()
+    firma += _VERSIONES.get(url, "")
+    return hashlib.sha1(firma.encode()).hexdigest()[:16] + ".png"
+
+
 def procesar_candidatos(candidatos):
     candidatos = [
         u for u in candidatos
@@ -314,34 +339,26 @@ def procesar_candidatos(candidatos):
     ]
     if not candidatos:
         return None
-    firma = HASH_VERSION + "|".join(candidatos)
-    for url in candidatos:
-        if url.startswith(MINE):
-            ruta = pathlib.Path(urllib.parse.unquote(url[len(RAIZ):]))
-            if ruta.exists():
-                firma += hashlib.sha1(ruta.read_bytes()).hexdigest()
-    archivo = hashlib.sha1(firma.encode()).hexdigest()[:16] + ".png"
-    destino = CARPETA / archivo
-    if destino.exists():
-        with _LOCK:
-            _STATS["cache"] += 1
-        return MIO + archivo
 
     mejor = None
-    for url in candidatos:
+    for url in candidatos:  # estricto: gana la primera fuente preferida que cargue
+        archivo = nombre_cache(url)
+        destino = CARPETA / archivo
+        if destino.exists():
+            with _LOCK:
+                _STATS["cache"] += 1
+            return MIO + archivo
         with _LOCK:
             if url in _FALLIDAS:
+                _STATS["omitidas_fallidas"] += 1
                 continue
         try:
-            logo = preparar(url)
-        except Exception:
+            mejor = preparar(url)
+            break
+        except Exception as e:
+            print(f"No cargó {url}: {e}", flush=True)
             with _LOCK:
                 _FALLIDAS.add(url)
-            continue
-        if mejor is None or max(logo.size) > max(mejor.size):
-            mejor = logo
-        if max(mejor.size) >= 200:
-            break  # la primera fuente preferida que sirva
 
     if mejor is None:
         with _LOCK:
@@ -476,7 +493,7 @@ def main():
         mios.setdefault("caracol2", mios["caracol"])
 
     texto = urllib.request.urlopen(SRC, timeout=60).read().decode("utf-8")
-    lineas = texto.splitlines()
+    lineas = [l.strip() for l in texto.splitlines() if l.strip()]
     if not lineas or not lineas[0].startswith("#EXTM3U") or len(lineas) < 100:
         raise SystemExit("La lista original llegó incompleta; no se sobrescribe")
 
@@ -503,6 +520,7 @@ def main():
         candidatos = buscar_candidatos(idx, nombre, grupo, mios, fox=fox, m_orig=orig_url)
 
         fijo = FIJOS.get(slug(RE_OPC.sub("", nombre)))
+        fijo = fijo or logo_telemundo(RE_OPC.sub("", nombre))
         if fijo:
             candidatos = [fijo]
 
@@ -519,6 +537,9 @@ def main():
         else:
             nombre = RE_NACIONAL.sub("", nombre)
         nombre = " ".join(RE_CALIDAD.sub("", nombre).split())
+
+        # algunas apps ignoran el "+" y juntan DSports + con DSports
+        nombre = re.sub(r"(?i)^dsports\s*\+", "DSports Plus", nombre)
 
         base = (grupo, normalizar_ascii(nombre).replace(" ", ""))
         nombre = titulos.setdefault(base, nombre)
