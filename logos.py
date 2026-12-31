@@ -53,14 +53,13 @@ LOGOS = {
     "win+": MINE + "WIN_SPORTS%2B_LOGOTV.png",
     **{f"espn {n}": LAM + f"espn-{n}-lam.png" for n in range(2, 8)},
     **{f"espn{n}": LAM + f"espn-{n}-lam.png" for n in range(2, 8)},
-    "nat geo": LAM + "national-geographic-lam.png",
-    "national geographic": LAM + "national-geographic-lam.png",
 }
 
 # Canales con logo fijo de tv-logos: no compiten con otras fuentes
 _HISTORY = LAM + "history-channel-lam.png"
 _H2 = LAM + "history-channel-2-lam.png"
 _ID = AR + "id-investigation-discovery-ar.png"
+_NATGEO = LAM + "national-geographic-lam.png"
 FIJOS = {
     "h2": _H2,
     "history2": _H2,
@@ -68,6 +67,9 @@ FIJOS = {
     "historychannel": _HISTORY,
     "discoveryid": _ID,
     "investigationdiscovery": _ID,
+    "natgeo": _NATGEO,
+    "natgeohd": _NATGEO,
+    "nationalgeographic": _NATGEO,
 }
 
 PAISES = {
