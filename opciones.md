@@ -239,8 +239,8 @@ El número es el orden en que aparece cada opción en la app.
 
 ## Honduras · Canal 11
 1. ✅ HD · opc 1
-2. ✅ HD · opc 2
-3. ✅ SD · opc 3
+2. ✅ SD · opc 3
+3. ❌ HD · opc 2
 
 ## Honduras · TSi
 1. ✅ HD · opc 1
@@ -266,7 +266,7 @@ El número es el orden en que aparece cada opción en la app.
 3. ✅ HD · opc 3
 
 ## Honduras · Q'Hubo TV
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## Honduras · RCV TV
 1. ✅ HD · opc 1
@@ -531,7 +531,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ❌ HD · opc 1
 
 ## México · XHFGL ON TV Canal 15
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## México · XHUNES Señal España
 1. ✅ HD · opc 1
@@ -1457,7 +1457,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## República Dominicana · Entuno TV
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## República Dominicana · Femenina TV
 1. ✅ HD · opc 1
@@ -1556,6 +1556,9 @@ El número es el orden en que aparece cada opción en la app.
 ## República Dominicana · Antena 21
 1. ✅ SD · opc 1
 
+## República Dominicana · Canalda 26
+1. ✅ HD · opc 1
+
 ## República Dominicana · RNN 27
 1. ✅ HD · opc 1
 
@@ -1628,7 +1631,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Venezuela · TVES
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Venezuela · Canal Grande Television
 1. ✅ sin calidad · opc 1
@@ -1720,13 +1723,13 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Bolivia · Unitel SCZ
-1. ❌ sin calidad · opc 1 · geo-blocked
+1. ✅ sin calidad · opc 1 · geo-blocked
 
 ## Bolivia · Unitel LPZ
-1. ✅ sin calidad · opc 1 · geo-blocked
+1. ❌ sin calidad · opc 1 · geo-blocked
 
 ## Bolivia · Unitel CBBA
-1. ✅ sin calidad · opc 1 · geo-blocked
+1. ❌ sin calidad · opc 1 · geo-blocked
 
 ## Bolivia · Unitel TV
 1. ✅ HD · opc 1
@@ -1916,7 +1919,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## España · Canal 7 TeleValencia
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## España · Onda Valencia TV
 1. ✅ sin calidad · opc 1
@@ -2043,7 +2046,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## España · Almería TV
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## España · Canal San Roque
 1. ✅ sin calidad · opc 1
@@ -2217,7 +2220,7 @@ El número es el orden en que aparece cada opción en la app.
 
 ## Anime · EnerGeek Retro
 1. ✅ sin calidad · opc 1
-2. ✅ sin calidad · opc 2
+2. ❌ sin calidad · opc 2
 
 ## Anime · TALTAL TV
 1. ✅ sin calidad · opc 1
@@ -2288,7 +2291,7 @@ El número es el orden en que aparece cada opción en la app.
 4. ✅ SD · opc 3
 
 ## Anime · EnerGeek Fan
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Anime · Animotion
 1. ✅ sin calidad · opc 1
@@ -2556,7 +2559,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Cine / Películas · Cine Feel Good – Verdi TV
-1. ❌ sin calidad · opc 2
+1. ✅ sin calidad · opc 2
 2. ❌ sin calidad · opc 1 · geo-blocked
 
 ## Cine / Películas · Artflix - Películas Clásicas
@@ -2639,7 +2642,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Cine / Películas · Action Movie Channel
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Cine / Películas · rumba TV cine
 1. ✅ sin calidad · opc 1
@@ -3640,7 +3643,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Informativos · Canal CVI Cubavision
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Informativos · WIPR
 1. ❌ sin calidad · opc 1
@@ -4434,9 +4437,9 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Deportes · TyC Sports
-1. ✅ sin calidad · opc 1
-2. ✅ sin calidad · opc 2
-3. ✅ sin calidad · opc 3
+1. ✅ sin calidad · opc 2
+2. ✅ sin calidad · opc 3
+3. ❌ sin calidad · opc 1
 
 ## Deportes · TNT Sports
 1. ✅ sin calidad · opc 1
@@ -4592,9 +4595,9 @@ El número es el orden en que aparece cada opción en la app.
 8. ✅ sin calidad · opc 10
 
 ## ESPN · ESPN
-1. ✅ HD · opc 1
-2. ✅ HD · opc 2
-3. ✅ HD · opc 3
+1. ✅ HD · opc 2
+2. ✅ HD · opc 3
+3. ❌ HD · opc 1
 
 ## ESPN · ESPN 2
 1. ✅ HD · opc 1
