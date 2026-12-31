@@ -464,6 +464,124 @@ def ordenar_opciones(lineas):
     return salida
 
 
+# ---------- Orden del catalogo ----------
+def _lista(texto):
+    return [x.strip() for x in texto.split("|")]
+
+
+DEPORTES = {"Deportes", "DSports", "FOX Sports", "Win Sports", "Movistar Deportes", "ESPN", "Sky Sports", "FIFA+"}
+PREMIUM = {"Cine / Películas Premium", "Entretenimiento Premium", "FOX", "Sony Channels"}
+OTROS = {
+    "Cine / Películas", "Entretenimiento / Cine / Series", "FreeTV", "Canela TV", "LG Channels",
+    "RUN:TIME TV", "Anime", "Doramas / Asia", "Fashion", "Tecnología", "TV Chichicasteca",
+}
+A_COLOMBIA = set(_lista(
+    "CityTV|Caracol Internacional|RCN Mas +|RCN Nuestra Tele|RCN Novelas|Cali TV|Canal Trece|NSTV|Visión Dorada TV"
+))
+
+# Categorias en el orden en que salen. Las que no esten aqui (paises) van despues de Musica.
+ORDEN_GRUPOS = _lista("Colombia|Noticias|Deportes|Cine y Entretenimiento|Documentales y Cultura|Infantiles|Música")
+AL_FINAL = ["Religiosos", "Otros"]
+
+# Canales que van primero dentro de cada categoria, en este orden
+PRIMEROS = {
+    "Colombia": _lista(
+        "Caracol|RCN|Caracol2|RCN2|CityTV|Teleantioquia|Telemedellín|Señal Colombia|Canal Capital|"
+        "Canal Institucional|Red+|Telecaribe|Telepacifico|Canal TRO|Telecafé|Canal Trece|Teleislas|"
+        "Caracol Internacional|RCN Nuestra Tele|RCN Novelas|RCN Mas +"
+    ),
+    "Noticias": _lista(
+        "Caracol|RCN|CNN en Español|Telemundo|Telemundo Noticias Ahora|DW Español|24h|N+|N+ Foro|"
+        "T13 En Vivo|RPP TV|Canal 26"
+    ),
+    "Deportes": _lista(
+        "Win Sports|Win+|ESPN|ESPN CO|ESPN 2|ESPN 3|ESPN 4|ESPN 5|ESPN 6|ESPN 7|ESPN Premium|"
+        "DSports|DSports 2|DSports Plus|FOX Sports|FOX Sports 2|FOX Sports 3|Movistar Deportes|"
+        "Sky Sports F1|Sky Sports LaLiga|TNT Sports|TNT Sports Premium|TyC Sports|TUDN|beIN Sports|"
+        "DAZN|DAZN F1|DAZN La Liga|Telemundo Deportes Ahora"
+    ),
+    "Cine y Entretenimiento": _lista(
+        "HBO|HBO2|HBO Plus|HBO Family|HBO Signature|HBO MUNDI|HBO POP|HBO Xtreme|TNT|Warner Channel|"
+        "STAR Channel|FX|FOX|Universal TV|Studio Universal|Cinemax|Cinecanal|Space|Sony|Cine Sony|"
+        "Sony Movies|AXN|AMC|Comedy Central|Univision|Telemundo"
+    ),
+    "Documentales y Cultura": _lista(
+        "History Channel|H2|Nat Geo|Discovery Channel|Animal Planet|Discovery Science|Discovery Turbo|"
+        "Discovery World|Discovery Theater|A&E|Discovery ID|Discovery Home & Health|TLC|E! Entertainment|Film & Arts"
+    ),
+    "Infantiles": _lista(
+        "Cartoon Network|Nickelodeon|Disney Channel|Disney Jr|Discovery Kids|Nick JR|Cartoonito|Tooncast|"
+        "Dreamswork|JETIX|Baby TV|BabyFirst"
+    ),
+}
+
+# Canales que se repiten en Noticias ademas de su categoria: (grupo original, nombre)
+EN_NOTICIAS = {
+    ("Colombia", "Caracol"), ("Colombia", "RCN"), ("Entretenimiento Premium", "Telemundo"),
+    ("España", "24h"),
+}
+
+
+def nombre_base(linea):
+    return " ".join(RE_PARENS.sub("", linea.rsplit(",", 1)[1]).split())
+
+
+def categoria(grupo, nombre):
+    if nombre in A_COLOMBIA:
+        return "Colombia"
+    if grupo in ("Informativos", "Telemundo Noticias"):
+        return "Noticias"
+    if grupo in DEPORTES:
+        return "Deportes"
+    if grupo in OTROS or nombre.startswith("Sony One"):
+        return "Otros"
+    if grupo in PREMIUM:
+        return "Cine y Entretenimiento"
+    return grupo
+
+
+def organizar(lineas):
+    cabecera, bloques, actual = [], [], None
+    for linea in lineas:
+        if linea.startswith("#EXTINF") and "," in linea:
+            actual = [linea]
+        elif actual is None:
+            cabecera.append(linea)
+        else:
+            actual.append(linea)
+            if not linea.startswith("#"):
+                bloques.append(actual)
+                actual = None
+
+    paises, entradas = [], []
+    for bloque in bloques:
+        g = RE_GROUP.search(bloque[0])
+        grupo = g[1] if g else ""
+        nombre = nombre_base(bloque[0])
+        destinos = [categoria(grupo, nombre)]
+        if (grupo, nombre) in EN_NOTICIAS:
+            destinos.append("Noticias")
+        for destino in destinos:
+            info = RE_GROUP.sub(lambda _: f'group-title="{destino}"', bloque[0])
+            entradas.append((destino, nombre, [info] + bloque[1:]))
+            if destino not in ORDEN_GRUPOS + AL_FINAL and destino not in paises:
+                paises.append(destino)
+
+    grupos = {g: i for i, g in enumerate(ORDEN_GRUPOS + paises + AL_FINAL)}
+    aparicion = {}
+    for destino, nombre, _ in entradas:
+        aparicion.setdefault((destino, nombre), len(aparicion))
+
+    def orden(entrada):
+        destino, nombre, _ = entrada
+        primeros = PRIMEROS.get(destino, [])
+        puesto = primeros.index(nombre) if nombre in primeros else len(primeros)
+        return grupos[destino], puesto, aparicion[(destino, nombre)]
+
+    entradas.sort(key=orden)
+    return cabecera + [linea for _, _, bloque in entradas for linea in bloque]
+
+
 def limpiar_sin_uso(en_uso):
     """Borra imagenes que llevan mas de DIAS_SIN_USO fuera de la lista."""
     registro = pathlib.Path("uso.json")
@@ -497,6 +615,11 @@ def main():
     if not lineas or not lineas[0].startswith("#EXTM3U") or len(lineas) < 100:
         raise SystemExit("La lista original llegó incompleta; no se sobrescribe")
 
+    # repara entradas sin la coma antes del nombre
+    lineas = [
+        re.sub(r'^(#EXTINF.*")\s*', r"\1,", l) if l.startswith("#EXTINF") and "," not in l else l
+        for l in lineas
+    ]
     lineas = ordenar_opciones(lineas)
     idx = indice()
     salida = []
@@ -574,6 +697,7 @@ def main():
             info_part, nombre_part = salida[pos].rsplit(",", 1)
             salida[pos] = RE_TVG_LOGO.sub("", info_part) + f' tvg-logo="{final_url}",' + nombre_part
 
+    salida = organizar(salida)
     pathlib.Path("lista.m3u").write_text("\n".join(salida) + "\n", encoding="utf-8")
 
     borrados = limpiar_sin_uso(archivos_en_uso)
