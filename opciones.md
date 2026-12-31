@@ -29,9 +29,9 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## El Salvador · Canal 10 TVES
-1. ✅ sin calidad · opc 1
-2. ✅ sin calidad · opc 2
-3. ✅ SD · opc 3
+1. ✅ sin calidad · opc 2
+2. ✅ SD · opc 3
+3. ❌ sin calidad · opc 1
 
 ## El Salvador · Canal 11 TuTV
 1. ✅ HD · opc 1
@@ -103,8 +103,8 @@ El número es el orden en que aparece cada opción en la app.
 
 ## Guatemala · TN23
 1. ✅ SD · opc 1
-2. ❌ SD · opc 2
-3. ❌ SD · opc 3
+2. ✅ SD · opc 3
+3. ❌ SD · opc 2
 
 ## Guatemala · TVGT PLUS
 1. ✅ HD · opc 1
@@ -127,7 +127,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Guatemala · Telecosta
-1. ❌ HD · opc 1
+1. ✅ HD · opc 1
 
 ## Guatemala · Como Antes TV
 1. ✅ HD · opc 1
@@ -381,15 +381,15 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Costa Rica · MultiCinema
-1. ✅ sin calidad · opc 3
-2. ❌ sin calidad · opc 1
-3. ❌ sin calidad · opc 2
+1. ✅ sin calidad · opc 2
+2. ✅ sin calidad · opc 3
+3. ❌ sin calidad · opc 1
 
 ## Costa Rica · ¡OPA!
 1. ✅ HD · opc 1
 
 ## Costa Rica · TDtv TD+
-1. ❌ HD · opc 1
+1. ✅ HD · opc 1
 
 ## Costa Rica · Canal 14
 1. ✅ HD · opc 1
@@ -454,9 +454,9 @@ El número es el orden en que aparece cada opción en la app.
 ## México · Azteca 7
 1. ✅ HD · opc 1
 2. ✅ HD · opc 2
-3. ✅ HD · opc 5
-4. ✅ SD · opc 4
-5. ❌ HD · opc 3
+3. ✅ HD · opc 3
+4. ✅ HD · opc 5
+5. ✅ SD · opc 4
 
 ## México · Imagen TV Plus
 1. ✅ HD · opc 1
@@ -534,7 +534,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## México · XHUNES Señal España
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## México · Tele Yucatan
 1. ✅ HD · opc 1
@@ -585,7 +585,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1 · geo-blocked
 
 ## Colombia · Canal CHD
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 2. ❌ sin calidad · opc 1
 
 ## Colombia · Red+
@@ -772,7 +772,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Ecuador · RTRTV
-1. ❌ HD · opc 1
+1. ✅ HD · opc 1
 
 ## Ecuador · Bacán Te Veo
 1. ✅ HD · opc 1
@@ -841,7 +841,7 @@ El número es el orden en que aparece cada opción en la app.
 3. ✅ sin calidad · opc 3
 
 ## Perú · Cosmos
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Perú · A1 TV
 1. ✅ HD · opc 1
@@ -863,7 +863,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Perú · Sol TV
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Perú · Mega TV
 1. ✅ HD · opc 1
@@ -950,7 +950,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Perú · Top FM TV
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## Perú · Cadena TV
 1. ✅ HD · opc 1
@@ -1059,11 +1059,11 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Chile · Canal 1 Ñuble
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## Chile · ClickTV
-1. ❌ sin calidad · opc 1
-2. ❌ sin calidad · opc 2
+1. ✅ sin calidad · opc 1
+2. ✅ sin calidad · opc 2
 
 ## Chile · Pucón TV
 1. ✅ HD · opc 1
@@ -1162,7 +1162,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Argentina · Lapacho Canal 11 Formosa
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Argentina · Canal 11 de la Costa
 1. ✅ sin calidad · opc 1
@@ -1175,7 +1175,7 @@ El número es el orden en que aparece cada opción en la app.
 2. ✅ SD · opc 2
 
 ## Argentina · Canal 21 Posadas
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Argentina · Net TV No 24/7]
 1. ✅ HD · opc 1
@@ -1225,8 +1225,8 @@ El número es el orden en que aparece cada opción en la app.
 2. ✅ HD · opc 2
 
 ## Paraguay · Telefuturo Paraguay
-1. ✅ HD · opc 1
-2. ✅ HD · opc 1 · geo-blocked
+1. ❌ HD · opc 1
+2. ❌ HD · opc 1 · geo-blocked
 
 ## Paraguay · GEN Paraguay
 1. ✅ HD · opc 1
@@ -1317,7 +1317,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ❌ sin calidad · opc 1
 
 ## Paraguay · Productiva TV
-1. ❌ HD · opc 1
+1. ✅ HD · opc 1
 
 ## Paraguay · Red Interior TV
 1. ✅ sin calidad · opc 1
@@ -1405,7 +1405,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ SD · opc 1
 
 ## República Dominicana · Cibaena TV
-1. ✅ SD · opc 1
+1. ❌ SD · opc 1
 
 ## República Dominicana · Citrico TV
 1. ✅ HD · opc 1
@@ -1436,7 +1436,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## República Dominicana · Del Pueblo TV
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## República Dominicana · Ecovision TV
 1. ✅ HD · opc 1
@@ -1508,8 +1508,8 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## República Dominicana · RTVD 4
-1. ✅ HD · opc 2
-2. ❌ HD · opc 1
+1. ✅ HD · opc 1
+2. ❌ HD · opc 2
 
 ## República Dominicana · Telemicro 5
 1. ✅ HD · opc 1
@@ -1723,13 +1723,13 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Bolivia · Unitel SCZ
-1. ✅ sin calidad · opc 1 · geo-blocked
+1. ❌ sin calidad · opc 1 · geo-blocked
 
 ## Bolivia · Unitel LPZ
-1. ✅ sin calidad · opc 1 · geo-blocked
+1. ❌ sin calidad · opc 1 · geo-blocked
 
 ## Bolivia · Unitel CBBA
-1. ✅ sin calidad · opc 1 · geo-blocked
+1. ❌ sin calidad · opc 1 · geo-blocked
 
 ## Bolivia · Unitel TV
 1. ✅ HD · opc 1
@@ -1785,7 +1785,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Bolivia · TVSXTV
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## Bolivia · SPC Canal 15
 1. ✅ sin calidad · opc 1
@@ -2092,7 +2092,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## España · Imás TV
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## España · TeleToledo
 1. ❌ sin calidad · opc 1
@@ -2219,8 +2219,8 @@ El número es el orden en que aparece cada opción en la app.
 1. ❌ sin calidad · opc 1
 
 ## Anime · EnerGeek Retro
-1. ✅ sin calidad · opc 1
-2. ✅ sin calidad · opc 2
+1. ❌ sin calidad · opc 1
+2. ❌ sin calidad · opc 2
 
 ## Anime · TALTAL TV
 1. ✅ sin calidad · opc 1
@@ -2286,9 +2286,9 @@ El número es el orden en que aparece cada opción en la app.
 
 ## Anime · Adult Swim
 1. ✅ HD · opc 4
-2. ✅ SD · opc 2
-3. ✅ SD · opc 3
-4. ❌ SD · opc 1
+2. ✅ SD · opc 1
+3. ✅ SD · opc 2
+4. ✅ SD · opc 3
 
 ## Anime · EnerGeek Fan
 1. ✅ sin calidad · opc 1
@@ -2460,7 +2460,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Cine / Películas · El 70 TV
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Cine / Películas · AllyTV
 1. ✅ sin calidad · opc 1
@@ -2636,13 +2636,13 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Cine / Películas · TeleCinco Trelew
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Cine / Películas · MultiVox La India
 1. ✅ sin calidad · opc 1
 
 ## Cine / Películas · Action Movie Channel
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Cine / Películas · rumba TV cine
 1. ✅ sin calidad · opc 1
@@ -2817,8 +2817,8 @@ El número es el orden en que aparece cada opción en la app.
 
 ## Cine / Películas Premium · CINE MEXICANO
 1. ✅ HD · opc 1
-2. ✅ HD · opc 2
-3. ✅ SD · opc 3
+2. ✅ SD · opc 3
+3. ❌ HD · opc 2
 
 ## Cine / Películas Premium · Claro Cinema
 1. ✅ sin calidad · opc 1
@@ -2832,12 +2832,12 @@ El número es el orden en que aparece cada opción en la app.
 
 ## Cine / Películas Premium · A3Cine
 1. ✅ HD · opc 1
-2. ✅ SD · opc 2
-3. ✅ SD · opc 3
+2. ✅ SD · opc 3
+3. ❌ SD · opc 2
 
 ## Cine / Películas Premium · FMH FarWest
-1. ✅ sin calidad · opc 2
-2. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
+2. ✅ sin calidad · opc 2
 
 ## Cine / Películas Premium · FMH reWIND
 1. ✅ sin calidad · opc 1
@@ -2873,7 +2873,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Cine / Películas Premium · Bollywood TV
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## Cine / Películas Premium · OSN TV Movies Hollywood
 1. ✅ HD · opc 1
@@ -2887,7 +2887,7 @@ El número es el orden en que aparece cada opción en la app.
 3. ✅ HD · opc 3
 
 ## Entretenimiento Premium · Unimas
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## Entretenimiento Premium · Telemundo
 1. ✅ HD · opc 1
@@ -2926,7 +2926,7 @@ El número es el orden en que aparece cada opción en la app.
 ## Entretenimiento Premium · Azteca UNO
 1. ✅ HD · opc 3
 2. ✅ SD · opc 1
-3. ❌ SD · opc 2
+3. ✅ SD · opc 2
 
 ## Entretenimiento Premium · Azcorazon
 1. ✅ HD · opc 2
@@ -2950,9 +2950,9 @@ El número es el orden en que aparece cada opción en la app.
 3. ✅ HD · opc 3
 
 ## Entretenimiento Premium · Unicable
-1. ✅ HD · opc 1
-2. ✅ HD · opc 2
-3. ✅ HD · opc 3
+1. ✅ HD · opc 2
+2. ✅ HD · opc 3
+3. ❌ HD · opc 1
 
 ## Entretenimiento Premium · Canal Claro
 1. ✅ HD · opc 1
@@ -3054,8 +3054,8 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ SD · opc 1
 
 ## Entretenimiento Premium · Canal 9
-1. ✅ sin calidad · opc 2
-2. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
+2. ✅ sin calidad · opc 2
 
 ## Entretenimiento Premium · Nueve
 1. ✅ sin calidad · opc 1
@@ -3070,7 +3070,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Entretenimiento / Cine / Series · TeleOnce
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · Cali TV
 1. ✅ sin calidad · opc 1
@@ -3097,7 +3097,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · Ultra TV Digital
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · Sicarios y Acción
 1. ❌ sin calidad · opc 1
@@ -3418,14 +3418,14 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · Canal Pulpo TV
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · Alternativa TV
 1. ✅ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · Planeta Radio TV
-1. ❌ sin calidad · opc 1
-2. ❌ sin calidad · opc 2
+1. ✅ sin calidad · opc 1
+2. ✅ sin calidad · opc 2
 
 ## Entretenimiento / Cine / Series · ContacTV
 1. ❌ sin calidad · opc 1
@@ -3535,7 +3535,7 @@ El número es el orden en que aparece cada opción en la app.
 ## Documentales y Cultura · Discovery Home & Health
 1. ✅ HD · opc 1
 2. ✅ SD · opc 2
-3. ❌ SD · opc 3
+3. ✅ SD · opc 3
 
 ## Documentales y Cultura · Discovery Science
 1. ✅ SD · opc 1
@@ -3582,11 +3582,11 @@ El número es el orden en que aparece cada opción en la app.
 2. ✅ sin calidad · opc 2
 
 ## Informativos · RT Noticias
-1. ❌ HD · opc 1
-2. ❌ SD · opc 1
+1. ✅ HD · opc 1
+2. ✅ SD · opc 1
 
 ## Informativos · RT Noticias
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Informativos · Garage TV
 1. ✅ SD · opc 1
@@ -3649,7 +3649,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ❌ sin calidad · opc 1
 
 ## Informativos · Cinevisión Canal 19
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Informativos · Telesur
 1. ✅ sin calidad · opc 1
@@ -3897,7 +3897,7 @@ El número es el orden en que aparece cada opción en la app.
 3. ✅ sin calidad · opc 3
 
 ## Infantiles · Canal LMS
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Infantiles · RetroMagico
 1. ✅ sin calidad · opc 1
@@ -4068,13 +4068,13 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Música · SOY Plancha TV
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Música · Urbano TV
 1. ✅ sin calidad · opc 1
 
 ## Música · Video Tour Channel
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Música · Vintage Music
 1. ❌ sin calidad · opc 1
@@ -4216,7 +4216,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Música · 88 Stereo
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Música · Gex TV
 1. ❌ sin calidad · opc 1
@@ -4299,14 +4299,14 @@ El número es el orden en que aparece cada opción en la app.
 10. ✅ sin calidad · opc 10
 
 ## FOX · FOX ESA
-1. ✅ HD · opc 1
-2. ✅ HD · opc 2
-3. ✅ HD · opc 3
+1. ✅ HD · opc 2
+2. ✅ HD · opc 3
+3. ❌ HD · opc 1
 
 ## FOX · FOX HND
-1. ✅ sin calidad · opc 1
-2. ✅ sin calidad · opc 2
-3. ✅ sin calidad · opc 3
+1. ✅ sin calidad · opc 2
+2. ✅ sin calidad · opc 3
+3. ❌ sin calidad · opc 1
 
 ## FOX · FOX CR
 1. ✅ sin calidad · opc 1
@@ -4315,8 +4315,8 @@ El número es el orden en que aparece cada opción en la app.
 
 ## FOX · FOX GUA
 1. ✅ sin calidad · opc 1
-2. ✅ sin calidad · opc 3
-3. ❌ sin calidad · opc 2
+2. ✅ sin calidad · opc 2
+3. ✅ sin calidad · opc 3
 
 ## FOX · FOX NIC
 1. ✅ sin calidad · opc 1
@@ -4326,15 +4326,15 @@ El número es el orden en que aparece cada opción en la app.
 ## Deportes · Claro Sports
 1. ✅ HD · opc 1
 2. ✅ HD · opc 2
-3. ✅ HD · opc 3
+3. ❌ HD · opc 3
 
 ## Deportes · Claro Sports 2
 1. ✅ HD · opc 1
 2. ✅ HD · opc 2
-3. ✅ HD · opc 3
+3. ❌ HD · opc 3
 
 ## Deportes · SBT
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Deportes · Multivisión Sports
 1. ❌ sin calidad · opc 1
@@ -4595,9 +4595,9 @@ El número es el orden en que aparece cada opción en la app.
 8. ✅ sin calidad · opc 10
 
 ## ESPN · ESPN
-1. ✅ HD · opc 1
-2. ✅ HD · opc 2
-3. ✅ HD · opc 3
+1. ✅ HD · opc 2
+2. ✅ HD · opc 3
+3. ❌ HD · opc 1
 
 ## ESPN · ESPN 2
 1. ✅ HD · opc 1
@@ -4663,7 +4663,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Religiosos · Spirit TV
-1. ❌ HD · opc 1
+1. ✅ HD · opc 1
 
 ## Religiosos · Vive Musica
 1. ✅ HD · opc 1
@@ -4687,7 +4687,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Religiosos · TV Getsemaní
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Religiosos · TV León de Judá
 1. ✅ sin calidad · opc 1
@@ -4882,7 +4882,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ❌ sin calidad · opc 1
 
 ## TV Chichicasteca · CANAL 36
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## TV Chichicasteca · CANAL 37
 1. ✅ sin calidad · opc 1
@@ -4915,7 +4915,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## TV Chichicasteca · CANAL 81
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## TV Chichicasteca · CANAL 83 TELEVISION CHICHICASTECA
 1. ✅ sin calidad · opc 1
