@@ -53,6 +53,7 @@ LOGOS = {
     "win+": MINE + "WIN_SPORTS%2B_LOGOTV.png",
     **{f"espn {n}": LAM + f"espn-{n}-lam.png" for n in range(2, 8)},
     **{f"espn{n}": LAM + f"espn-{n}-lam.png" for n in range(2, 8)},
+    "nat geo": LAM + "national-geographic-lam.png",
 }
 
 # Canales con logo fijo de tv-logos: no compiten con otras fuentes
