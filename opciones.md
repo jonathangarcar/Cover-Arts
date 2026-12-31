@@ -585,7 +585,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1 · geo-blocked
 
 ## Colombia · Canal CHD
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 2. ❌ sin calidad · opc 1
 
 ## Colombia · Red+
@@ -1063,7 +1063,7 @@ El número es el orden en que aparece cada opción en la app.
 
 ## Chile · ClickTV
 1. ✅ sin calidad · opc 1
-2. ✅ sin calidad · opc 2
+2. ❌ sin calidad · opc 2
 
 ## Chile · Pucón TV
 1. ✅ HD · opc 1
@@ -1084,7 +1084,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Chile · Chile Channel TV
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## Chile · U Los Lagos TV
 1. ❌ HD · opc 1
@@ -1103,7 +1103,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ❌ HD · opc 1 · geo-blocked
 
 ## Argentina · Telefe Salta
-1. ❌ HD · opc 1
+1. ✅ HD · opc 1
 2. ❌ HD · opc 1
 
 ## Argentina · Telefe Internacional
@@ -1548,7 +1548,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## República Dominicana · Canal 17 RTVD
-1. ❌ HD · opc 1
+1. ✅ HD · opc 1
 
 ## República Dominicana · Canal Digital 18
 1. ✅ SD · opc 1
@@ -1575,7 +1575,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## República Dominicana · Extra 86 TV
-1. ✅ HD · opc 1
+1. ❌ HD · opc 1
 
 ## República Dominicana · Valle Nuevo TV
 1. ✅ HD · opc 1
@@ -1714,7 +1714,7 @@ El número es el orden en que aparece cada opción en la app.
 2. ✅ SD · opc 2
 
 ## Bolivia · Univalle Televisión
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Bolivia · UMSA TVU
 1. ✅ sin calidad · opc 1
@@ -1823,7 +1823,7 @@ El número es el orden en que aparece cada opción en la app.
 2. ✅ sin calidad · opc 2
 
 ## España · 24h Canarias
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## España · 24h Catalunya
 1. ✅ sin calidad · opc 1
@@ -1916,7 +1916,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## España · Canal 7 TeleValencia
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## España · Onda Valencia TV
 1. ✅ sin calidad · opc 1
@@ -2095,7 +2095,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ❌ sin calidad · opc 1
 
 ## España · TV Aranda
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## España · Distrito TV
 1. ✅ sin calidad · opc 1
@@ -2550,23 +2550,23 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Cine / Películas · Planeta de Cine
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Cine / Películas · Cines Verdi TV
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Cine / Películas · Cine Feel Good – Verdi TV
-1. ✅ sin calidad · opc 2
+1. ❌ sin calidad · opc 2
 2. ❌ sin calidad · opc 1 · geo-blocked
 
 ## Cine / Películas · Artflix - Películas Clásicas
 1. ✅ sin calidad · opc 1
 
 ## Cine / Películas · Grjngo - Películas Del Oeste
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Cine / Películas · Cine Western
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Cine / Películas · WEST TV
 1. ✅ sin calidad · opc 1
@@ -2895,8 +2895,8 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 2. ✅ sin calidad · opc 2
 3. ✅ sin calidad · opc 3
-4. ✅ sin calidad · opc 4
-5. ✅ sin calidad · opc 5
+4. ✅ sin calidad · opc 5
+5. ❌ sin calidad · opc 4
 
 ## Entretenimiento Premium · Telemundo Miami
 1. ✅ sin calidad · opc 1
@@ -3385,7 +3385,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · UPEA TV
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · RN Televisión
 1. ✅ sin calidad · opc 1
@@ -3415,7 +3415,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · Canal Pulpo TV
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Entretenimiento / Cine / Series · Alternativa TV
 1. ✅ sin calidad · opc 1
@@ -3817,7 +3817,7 @@ El número es el orden en que aparece cada opción en la app.
 ## Infantiles · Canal infantil
 1. ✅ sin calidad · opc 1
 2. ✅ sin calidad · opc 2
-3. ❌ sin calidad · opc 3
+3. ✅ sin calidad · opc 3
 
 ## Infantiles · BabyFirst
 1. ✅ SD · opc 1
@@ -3913,7 +3913,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Infantiles · Tiguerito TV
-1. ✅ sin calidad · opc 1
+1. ❌ sin calidad · opc 1
 
 ## Infantiles · MAXC KIDS TV
 1. ✅ sin calidad · opc 1
@@ -4065,7 +4065,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Música · SOY Plancha TV
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Música · Urbano TV
 1. ✅ sin calidad · opc 1
@@ -4074,7 +4074,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Música · Vintage Music
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Música · Voice Over Television
 1. ✅ sin calidad · opc 1
@@ -4219,7 +4219,7 @@ El número es el orden en que aparece cada opción en la app.
 1. ❌ sin calidad · opc 1
 
 ## Música · VM Latino
-1. ❌ sin calidad · opc 1
+1. ✅ sin calidad · opc 1
 
 ## Música · MasMusica FM
 1. ✅ sin calidad · opc 1
@@ -4434,9 +4434,9 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ sin calidad · opc 1
 
 ## Deportes · TyC Sports
-1. ✅ sin calidad · opc 1
-2. ✅ sin calidad · opc 2
-3. ✅ sin calidad · opc 3
+1. ✅ sin calidad · opc 2
+2. ✅ sin calidad · opc 3
+3. ❌ sin calidad · opc 1
 
 ## Deportes · TNT Sports
 1. ✅ sin calidad · opc 1
@@ -4465,8 +4465,8 @@ El número es el orden en que aparece cada opción en la app.
 1. ✅ HD · opc 1
 
 ## Deportes · DAZN F1
-1. ✅ sin calidad · opc 1
-2. ✅ sin calidad · opc 3
+1. ✅ sin calidad · opc 3
+2. ❌ sin calidad · opc 1
 3. ❌ sin calidad · opc 2
 
 ## Deportes · Deportes13
@@ -4547,7 +4547,7 @@ El número es el orden en que aparece cada opción en la app.
 2. ✅ sin calidad · opc 2
 3. ✅ sin calidad · opc 3
 4. ✅ sin calidad · opc 4
-5. ✅ sin calidad · opc 5
+5. ❌ sin calidad · opc 5
 
 ## DSports · DSports +
 1. ✅ sin calidad · opc 1
