@@ -5,11 +5,11 @@ http://152.231.29.130:8000/play/a0em/index.m3u8
 http://181.78.21.171:8000/play/a07x/index.m3u8
 #EXTINF:-1 group-title="Colombia" tvg-id="c163.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/5ffc77b908158511.png",Caracol
 http://181.79.87.130:8000/play/a07t/index.m3u8
-#EXTINF:-1 group-title="Colombia" tvg-id="c161.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/6395ffab65335cd5.png",RCN
+#EXTINF:-1 group-title="Colombia" tvg-id="c161.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/596ac3ed3663b797.png",RCN
 http://181.78.8.199:8000/play/a09l/index.m3u8
-#EXTINF:-1 group-title="Colombia" tvg-id="c161.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/6395ffab65335cd5.png",RCN
+#EXTINF:-1 group-title="Colombia" tvg-id="c161.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/596ac3ed3663b797.png",RCN
 http://181.78.21.171:8000/play/a043/index.m3u8
-#EXTINF:-1 group-title="Colombia" tvg-id="c161.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/6395ffab65335cd5.png",RCN
+#EXTINF:-1 group-title="Colombia" tvg-id="c161.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/596ac3ed3663b797.png",RCN
 http://181.78.8.199:8000/play/a0az/index.m3u8
 #EXTINF:-1 group-title="Colombia" tvg-id="c164.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/d4fb8b39d49f05f4.png",Caracol2
 http://152.231.29.139:8000/play/a0jz/index.m3u8
@@ -164,11 +164,11 @@ http://152.231.29.130:8000/play/a0em/index.m3u8
 http://181.78.21.171:8000/play/a07x/index.m3u8
 #EXTINF:-1 group-title="Noticias" tvg-id="c163.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/5ffc77b908158511.png",Caracol
 http://181.79.87.130:8000/play/a07t/index.m3u8
-#EXTINF:-1 group-title="Noticias" tvg-id="c161.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/6395ffab65335cd5.png",RCN
+#EXTINF:-1 group-title="Noticias" tvg-id="c161.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/596ac3ed3663b797.png",RCN
 http://181.78.8.199:8000/play/a09l/index.m3u8
-#EXTINF:-1 group-title="Noticias" tvg-id="c161.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/6395ffab65335cd5.png",RCN
+#EXTINF:-1 group-title="Noticias" tvg-id="c161.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/596ac3ed3663b797.png",RCN
 http://181.78.21.171:8000/play/a043/index.m3u8
-#EXTINF:-1 group-title="Noticias" tvg-id="c161.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/6395ffab65335cd5.png",RCN
+#EXTINF:-1 group-title="Noticias" tvg-id="c161.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/596ac3ed3663b797.png",RCN
 http://181.78.8.199:8000/play/a0az/index.m3u8
 #EXTINF:-1 group-title="Noticias" tvg-id="CNNenEspanol.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/06ee36142df5690e.png",CNN en Español (Internacional / América)
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist/amg00803-cnnfastinternational-cnnesponal-lges/playlist.m3u8
@@ -362,11 +362,11 @@ http://181.78.21.38:8000/play/a07r/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-id="c1358.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/74dcbfa750802302.png",Win+
 http://186.148.184.22:8000/play/a0ih/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-id="ESPN.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/df4e0496366e19b9.png",ESPN
+http://200.62.232.50:3542/play/a0gl/index.m3u8
+#EXTINF:-1 group-title="Deportes" tvg-id="ESPN.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/df4e0496366e19b9.png",ESPN
 http://190.97.187.228:8000/play/a06e
 #EXTINF:-1 group-title="Deportes" tvg-id="ESPN.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/df4e0496366e19b9.png",ESPN
 http://45.5.117.187:8000/play/a049/index.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-id="ESPN.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/df4e0496366e19b9.png",ESPN
-http://200.62.232.50:3542/play/a0gl/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-id="c1367.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/df4e0496366e19b9.png",ESPN (Perú)
 http://38.52.200.209:8000/play/a08y/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-id="c1369.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/df4e0496366e19b9.png",ESPN CO
@@ -486,9 +486,9 @@ http://181.119.177.253:8000/play/a0dz/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-id="c1277.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/c0afa739d30d4096.png",Sky Sports LaLiga
 http://181.119.215.61:8000/play/a07q/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-id="c1277.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/c0afa739d30d4096.png",Sky Sports LaLiga
-http://186.33.1.71:8000/play/a03u/index.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-id="c1277.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/c0afa739d30d4096.png",Sky Sports LaLiga
 http://186.33.24.156:8000/play/a0lx/index.m3u8
+#EXTINF:-1 group-title="Deportes" tvg-id="c1277.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/c0afa739d30d4096.png",Sky Sports LaLiga
+http://186.33.1.71:8000/play/a03u/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-id="c1277.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/c0afa739d30d4096.png",Sky Sports LaLiga
 http://186.148.184.22:8000/play/a0i6/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-id="c1321.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/5a0853e6c0458dfc.png",TNT Sports
@@ -506,11 +506,11 @@ http://190.108.83.69:8000/play/a03i/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-id="TyCSports.gt" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/6810cf09f9ef0141.png",TyC Sports (Internacional)
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-id="c1320.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/6810cf09f9ef0141.png",TyC Sports
+http://45.186.254.75:8000/play/a08n/index.m3u8
+#EXTINF:-1 group-title="Deportes" tvg-id="c1320.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/6810cf09f9ef0141.png",TyC Sports
 http://181.79.87.130:8000/play/a0ck/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-id="c1320.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/6810cf09f9ef0141.png",TyC Sports
 http://38.49.138.194:8000/play/a032/index.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-id="c1320.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/6810cf09f9ef0141.png",TyC Sports
-http://45.186.254.75:8000/play/a08n/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-id="TUDN.ni" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/4ec6657588623210.png",TUDN
 http://181.119.177.253:8000/play/a0ds/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-id="TUDN.ni" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/4ec6657588623210.png",TUDN
@@ -962,9 +962,9 @@ http://167.249.29.104:8000/play/a09j/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="CineMexicano.gt" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/1be3cc02a92dd822.png",CINE MEXICANO
 http://181.78.8.199:8000/play/a0e1/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="CineMexicano.gt" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/1be3cc02a92dd822.png",CINE MEXICANO
-http://168.228.44.241:9997/play/a08d/index.m3u8
-#EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="CineMexicano.gt" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/1be3cc02a92dd822.png",CINE MEXICANO
 http://45.5.117.57:8200/play/a0i3/index.m3u8
+#EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="CineMexicano.gt" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/1be3cc02a92dd822.png",CINE MEXICANO
+http://168.228.44.241:9997/play/a08d/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c851.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/552e8e3484e87877.png",Claro Cinema
 http://45.182.22.53:8000/play/a0b1/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c851.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/552e8e3484e87877.png",Claro Cinema
@@ -980,9 +980,9 @@ http://38.236.104.102:51002/play/a0fi/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c853.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/558e24026caea5c0.png",A3Cine
 http://45.166.93.156:9999/play/a00h/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c853.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/558e24026caea5c0.png",A3Cine
-http://45.166.93.156:9999/play/a0ju/index.m3u8
-#EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c853.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/558e24026caea5c0.png",A3Cine
 http://45.5.117.57:8200/play/a0hq/index.m3u8
+#EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c853.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/558e24026caea5c0.png",A3Cine
+http://45.166.93.156:9999/play/a0ju/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c854.local" tvg-logo="https://www.fmh.la/img/logo_farwest.png",FMH FarWest
 http://147.75.122.125:8000/play/a033/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c854.local" tvg-logo="https://www.fmh.la/img/logo_farwest.png",FMH FarWest
@@ -1072,9 +1072,9 @@ http://38.65.174.245:8000/play/a0cc/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="AzCorazon.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/f3724232e6da1374.png",Azcorazon
 http://181.119.177.253:8000/play/a01k/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="AzCorazon.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/f3724232e6da1374.png",Azcorazon
-http://45.167.1.139:8000/play/a014
-#EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="AzCorazon.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/f3724232e6da1374.png",Azcorazon
 http://186.148.175.138:8000/play/a056
+#EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="AzCorazon.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/f3724232e6da1374.png",Azcorazon
+http://45.167.1.139:8000/play/a014
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="DHE.gt" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/f30542b626fd592f.png",DHE
 http://181.224.255.210:8001/play/a0nt/index.m3u8?hls
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="DHE.gt" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/f30542b626fd592f.png",DHE
@@ -1082,11 +1082,11 @@ http://45.228.234.62:8000/play/a038/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="DHE.gt" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/f30542b626fd592f.png",DHE
 http://45.182.22.53:8000/play/a091/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="UniCable.mx" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/83bdafd3e7b04a54.png",Unicable
+http://31.207.91.233:8000/play/a0bw/index.m3u8
+#EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="UniCable.mx" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/83bdafd3e7b04a54.png",Unicable
 http://186.33.1.71:8000/play/a04x/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="UniCable.mx" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/83bdafd3e7b04a54.png",Unicable
 http://177.10.184.60:8002/play/a01o/index.m3u8
-#EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="UniCable.mx" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/83bdafd3e7b04a54.png",Unicable
-http://31.207.91.233:8000/play/a0bw/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="CanalClaro.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/4a42d80a2a7f685b.png",Canal Claro
 http://200.76.0.25:8000/play/a02d/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="CanalClaro.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/4a42d80a2a7f685b.png",Canal Claro
@@ -1186,17 +1186,17 @@ https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c1281.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/e21f9ef5a2195f56.png",FOX Bolivia
 http://186.33.57.100:8000/play/a1vl/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c1284.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/e21f9ef5a2195f56.png",FOX ESA
+http://201.207.54.159:8000/play/a0d3/index.m3u8
+#EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c1284.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/e21f9ef5a2195f56.png",FOX ESA
 http://186.33.0.57:8000/play/a069/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c1284.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/e21f9ef5a2195f56.png",FOX ESA
 http://190.115.12.197:8000/play/a037/index.m3u8
-#EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c1284.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/e21f9ef5a2195f56.png",FOX ESA
-http://201.207.54.159:8000/play/a0d3/index.m3u8
+#EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c1285.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/e21f9ef5a2195f56.png",FOX HND
+http://45.5.117.57:8200/play/a0hi/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c1285.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/e21f9ef5a2195f56.png",FOX HND
 http://38.225.117.1:9005/play/a027/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c1285.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/e21f9ef5a2195f56.png",FOX HND
 http://186.33.3.130:5000/play/a0lf/index.m3u8
-#EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c1285.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/e21f9ef5a2195f56.png",FOX HND
-http://45.5.117.57:8200/play/a0hi/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c1286.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/e21f9ef5a2195f56.png",FOX CR
 http://45.130.161.15:8000/play/a039/index.m3u8
 #EXTINF:-1 group-title="Cine y Entretenimiento" tvg-id="c1286.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/e21f9ef5a2195f56.png",FOX CR
@@ -1416,11 +1416,11 @@ https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Infantiles" tvg-id="c1138.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/44a041557e89eaf1.png",LooLoo Kids (ES)
 https://jmp2.uk/stvp-ES5000001CS
 #EXTINF:-1 group-title="Infantiles" tvg-id="c1139.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/2781dc0b3991628c.png",Plim Plim TV
-http://167.249.29.109:8000/play/a07j/index.m3u8
-#EXTINF:-1 group-title="Infantiles" tvg-id="c1139.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/2781dc0b3991628c.png",Plim Plim TV
 http://181.224.89.128:5180/play/a23k/index.m3u8
 #EXTINF:-1 group-title="Infantiles" tvg-id="c1139.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/2781dc0b3991628c.png",Plim Plim TV
 http://179.1.134.78:8000/play/a08z/index.m3u8
+#EXTINF:-1 group-title="Infantiles" tvg-id="c1139.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/2781dc0b3991628c.png",Plim Plim TV
+http://167.249.29.109:8000/play/a07j/index.m3u8
 #EXTINF:-1 group-title="Infantiles" tvg-id="c1140.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/52e56d7872ca6840.png",Canal infantil
 http://181.78.21.171:8000/play/a093/index.m3u8
 #EXTINF:-1 group-title="Infantiles" tvg-id="c1140.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/52e56d7872ca6840.png",Canal infantil
@@ -1732,11 +1732,11 @@ https://streamingcws30.com/tves/videotves/playlist.m3u8
 #EXTINF:-1 group-title="El Salvador" tvg-id="c7.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/0dd12c2334bde405.png",Canal 11 TuTV
 https://stream.giostreaming.app/canal11/canal11.m3u8
 #EXTINF:-1 group-title="El Salvador" tvg-id="Canal12.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/95609c23dc5265a8.png",Canal 12
-http://45.167.1.139:8000/play/a01x
-#EXTINF:-1 group-title="El Salvador" tvg-id="Canal12.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/95609c23dc5265a8.png",Canal 12
 http://181.119.177.253:8000/play/a05z/index.m3u8
 #EXTINF:-1 group-title="El Salvador" tvg-id="Canal12.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/95609c23dc5265a8.png",Canal 12
 http://186.33.0.57:8000/play/a02d/index.m3u8
+#EXTINF:-1 group-title="El Salvador" tvg-id="Canal12.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/95609c23dc5265a8.png",Canal 12
+http://45.167.1.139:8000/play/a01x
 #EXTINF:-1 group-title="El Salvador" tvg-id="c9.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/a86943bbe17b3edf.png",Canal TRV
 https://stream.ontvmx.com/ontv/CNMLXR0Z6FPtGdjcI4/playlist.m3u8
 #EXTINF:-1 group-title="El Salvador" tvg-id="Canal19.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/5501be27af48b5ba.png",Megavision Canal 19
@@ -2289,9 +2289,9 @@ http://205.235.6.29:8000/play/a0ut/index.m3u8?hls
 #EXTINF:-1 group-title="Perú" tvg-id="c240.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/5484ed9ec2fcb3dc.png",Willax TV
 http://181.224.255.210:8001/play/a0s7/index.m3u8?hls
 #EXTINF:-1 group-title="Perú" tvg-id="c240.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/5484ed9ec2fcb3dc.png",Willax TV
-http://45.173.201.19:5000/play/a00v/index.m3u8
-#EXTINF:-1 group-title="Perú" tvg-id="c240.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/5484ed9ec2fcb3dc.png",Willax TV
 http://45.186.254.75:8000/play/a0ex/index.m3u8
+#EXTINF:-1 group-title="Perú" tvg-id="c240.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/5484ed9ec2fcb3dc.png",Willax TV
+http://45.173.201.19:5000/play/a00v/index.m3u8
 #EXTINF:-1 group-title="Perú" tvg-id="c241.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/1b9b62ecf6bf05ae.png",Panamericana Televisión
 http://181.224.255.210:8001/play/a0s5/index.m3u8?hls
 #EXTINF:-1 group-title="Perú" tvg-id="c241.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/1b9b62ecf6bf05ae.png",Panamericana Televisión
@@ -2448,9 +2448,9 @@ https://iptv.bitred.cl/tvn/index.m3u8
 #EXTINF:-1 group-title="Chile" tvg-id="c297.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/e3783b33330e5c32.png",TVN
 http://181.78.121.15:8000/play/a00k/index.m3u8
 #EXTINF:-1 group-title="Chile" tvg-id="c297.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/e3783b33330e5c32.png",TVN
-http://190.119.112.28:8000/play/a05w/index.m3u8
-#EXTINF:-1 group-title="Chile" tvg-id="c297.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/e3783b33330e5c32.png",TVN
 http://181.79.89.25:8000/play/a031
+#EXTINF:-1 group-title="Chile" tvg-id="c297.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/e3783b33330e5c32.png",TVN
+http://190.119.112.28:8000/play/a05w/index.m3u8
 #EXTINF:-1 group-title="Chile" tvg-id="c298.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/e3783b33330e5c32.png",TVN3
 https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8
 #EXTINF:-1 group-title="Chile" tvg-id="c299.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/9080b191c5cad85b.png",La Mix TV
@@ -2639,10 +2639,10 @@ https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8
 https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8
 #EXTINF:-1 group-title="Paraguay" tvg-id="latele.py" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/9a12f86d6dee0803.png",Latele
 #EXTVLCOPT:http-referrer=https://www.latele.com.py/en-vivo
-https://rds3tf.desdeparaguay.net/latele/latele_py_baja/playlist.m3u8?admin=tvaccion
+https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 group-title="Paraguay" tvg-id="latele.py" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/9a12f86d6dee0803.png",Latele
 #EXTVLCOPT:http-referrer=https://www.latele.com.py/en-vivo
-https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion
+https://rds3tf.desdeparaguay.net/latele/latele_py_baja/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 group-title="Paraguay" tvg-id="AmericaParaguay.py" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/fce4544d9bd4c11e.png",America TV
 https://tv.mitvparaguay.com/hls?id=americatv
 #EXTINF:-1 group-title="Paraguay" tvg-id="c366.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/5eaede9bb314e52e.png",Monumental TV
@@ -3562,9 +3562,9 @@ https://183.giatvcdn.com/giatvplayout7/giatv-209624/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Otros" tvg-id="c694.local",TV Grupo Medios Mendoza Anime
 https://183.giatvcdn.com/giatvplayout7/giatv-211565/playlist.m3u8
 #EXTINF:-1 group-title="Otros" tvg-id="c695.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/858f0c9afdbf2f1f.png",ETC TV (Chile)
-http://186.5.77.99:8000/play/a0qs/index.m3u8
-#EXTINF:-1 group-title="Otros" tvg-id="c695.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/858f0c9afdbf2f1f.png",ETC TV (Chile)
 http://38.56.111.14:8000/play/a00k/index.m3u8
+#EXTINF:-1 group-title="Otros" tvg-id="c695.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/858f0c9afdbf2f1f.png",ETC TV (Chile)
+http://186.5.77.99:8000/play/a0qs/index.m3u8
 #EXTINF:-1 group-title="Otros" tvg-id="c695.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/858f0c9afdbf2f1f.png",ETC TV (Chile)
 http://45.4.3.177:9999/play/a0ge
 #EXTINF:-1 group-title="Otros" tvg-id="BitMe.ni" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/5d5935ac4359db28.png",Bitme (México)
