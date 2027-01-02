@@ -1360,11 +1360,11 @@ http://186.148.196.100:8000/play/a00s
 #EXTINF:-1 group-title="Infantiles" tvg-id="DiscoveryKids.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/47ac099b1d0e4444.png",Discovery Kids
 http://181.143.237.211:85/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="Infantiles" tvg-id="NickJr.gt" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/0754a8984258f6c2.png",Nick JR
-http://138.99.179.64:8000/play/a03y/index.m3u8
-#EXTINF:-1 group-title="Infantiles" tvg-id="NickJr.gt" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/0754a8984258f6c2.png",Nick JR
 http://181.79.87.130:8000/play/a032/index.m3u8
 #EXTINF:-1 group-title="Infantiles" tvg-id="NickJr.gt" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/0754a8984258f6c2.png",Nick JR
 http://181.78.73.153:8000/play/a032/index.m3u8
+#EXTINF:-1 group-title="Infantiles" tvg-id="NickJr.gt" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/0754a8984258f6c2.png",Nick JR
+http://138.99.179.64:8000/play/a03y/index.m3u8
 #EXTINF:-1 group-title="Infantiles" tvg-id="Cartoonito.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/545e4951c8f621cd.png",Cartoonito
 http://38.211.119.31:50002/play/a0et/index.m3u8
 #EXTINF:-1 group-title="Infantiles" tvg-id="Cartoonito.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/545e4951c8f621cd.png",Cartoonito
@@ -1561,9 +1561,9 @@ https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb_output_0.
 #EXTINF:-1 group-title="Música" tvg-id="c1205.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/36f3b69b1aca34ec.png",XITE HITS TV
 https://xite-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Música" tvg-id="c1206.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/dda19ba21c41df43.png",RumbaTV
-http://191.97.55.72:8000/play/a0035/index.m3u8
-#EXTINF:-1 group-title="Música" tvg-id="c1206.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/dda19ba21c41df43.png",RumbaTV
 http://200.48.65.77:8000/play/a01z
+#EXTINF:-1 group-title="Música" tvg-id="c1206.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/dda19ba21c41df43.png",RumbaTV
+http://191.97.55.72:8000/play/a0035/index.m3u8
 #EXTINF:-1 group-title="Música" tvg-id="c1207.local" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/87/Vevo_logo.svg/revision/latest?cb=20160413003457",VEVO LATINO
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Música" tvg-id="ConcertChannel.sv" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/96bae56c84eb2d63.png",Concert Channel (Internacional)
@@ -1930,11 +1930,11 @@ http://45.228.234.62:8000/play/a069/index.m3u8
 #EXTVLCOPT:http-referrer=https://teleceiba.com/en-vivo/
 https://teleceiba.com/stream/tlcb720.m3u8
 #EXTINF:-1 group-title="Honduras" tvg-id="AztecaHonduras.hn" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/95feab3e314d04af.png",Azteca Honduras
-http://168.228.44.241:9997/play/a02k/index.m3u8
-#EXTINF:-1 group-title="Honduras" tvg-id="AztecaHonduras.hn" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/95feab3e314d04af.png",Azteca Honduras
 http://45.226.205.107:48000/play/a046/index.m3u8
 #EXTINF:-1 group-title="Honduras" tvg-id="AztecaHonduras.hn" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/95feab3e314d04af.png",Azteca Honduras
 http://190.97.183.101:8028/play/a16p/index.m3u8
+#EXTINF:-1 group-title="Honduras" tvg-id="AztecaHonduras.hn" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/95feab3e314d04af.png",Azteca Honduras
+http://168.228.44.241:9997/play/a02k/index.m3u8
 #EXTINF:-1 group-title="Honduras" tvg-id="c73.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/ef48df612a373843.png",Q'Hubo TV
 https://amixtv.com:8081/qhubotv/index.fmp4.m3u8
 #EXTINF:-1 group-title="Honduras" tvg-id="c74.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/a37004a82e4c1de0.png",RCV TV
@@ -2289,9 +2289,9 @@ http://205.235.6.29:8000/play/a0ut/index.m3u8?hls
 #EXTINF:-1 group-title="Perú" tvg-id="c240.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/5484ed9ec2fcb3dc.png",Willax TV
 http://181.224.255.210:8001/play/a0s7/index.m3u8?hls
 #EXTINF:-1 group-title="Perú" tvg-id="c240.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/5484ed9ec2fcb3dc.png",Willax TV
-http://45.186.254.75:8000/play/a0ex/index.m3u8
-#EXTINF:-1 group-title="Perú" tvg-id="c240.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/5484ed9ec2fcb3dc.png",Willax TV
 http://45.173.201.19:5000/play/a00v/index.m3u8
+#EXTINF:-1 group-title="Perú" tvg-id="c240.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/5484ed9ec2fcb3dc.png",Willax TV
+http://45.186.254.75:8000/play/a0ex/index.m3u8
 #EXTINF:-1 group-title="Perú" tvg-id="c241.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/1b9b62ecf6bf05ae.png",Panamericana Televisión
 http://181.224.255.210:8001/play/a0s5/index.m3u8?hls
 #EXTINF:-1 group-title="Perú" tvg-id="c241.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/1b9b62ecf6bf05ae.png",Panamericana Televisión
@@ -2853,13 +2853,13 @@ https://www.dailymotion.com/video/x9hvyy0
 #EXTINF:-1 group-title="República Dominicana" tvg-id="c455.local" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/f3c1208c84bb40bb.png",Color Vision 9
 https://www.dailymotion.com/video/x7gy059
 #EXTINF:-1 group-title="República Dominicana" tvg-id="TeleAntillas.dr" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/cdf12601229f8e3a.png",Tele Antillas
-http://45.184.103.250:8888/play/a0mi/index.m3u8
-#EXTINF:-1 group-title="República Dominicana" tvg-id="TeleAntillas.dr" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/cdf12601229f8e3a.png",Tele Antillas
 http://200.59.191.177:8000/play/a0mi/index.m3u8?hls
 #EXTINF:-1 group-title="República Dominicana" tvg-id="TeleAntillas.dr" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/cdf12601229f8e3a.png",Tele Antillas
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
 #EXTVLCOPT:http-referrer=https://teleantillas.com.do/
 https://www.dailymotion.com/video/x8mwmvs
+#EXTINF:-1 group-title="República Dominicana" tvg-id="TeleAntillas.dr" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/cdf12601229f8e3a.png",Tele Antillas
+http://45.184.103.250:8888/play/a0mi/index.m3u8
 #EXTINF:-1 group-title="República Dominicana" tvg-id="Telesistema11.dr" tvg-logo="https://raw.githubusercontent.com/jonathangarcar/Cover-Arts/main/landscape/8a6b3319ca9f035d.png",Telesistemas 11
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
 #EXTVLCOPT:http-referrer=https://telesistema11.com.do/
